@@ -1,8 +1,7 @@
 
+#  屠鸡·Jump！Chicken
 
-### 屠鸡·Jump！Chicken
-
-`Team `
+## Team 
 `•	Scrum主管：科理`
 `•	产品负责人：罗诚， 胜强 `
 `•	开发人员：罗诚，胜强 ，科理`
