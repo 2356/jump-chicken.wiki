@@ -27,6 +27,9 @@
 > * 架构源于涂鸦跳跃所带来的构想。
 > * 设计方面全由我（科理）负责，包括UI的所有按钮、角色、背景的绘制，已经游戏元素的设想。
 
+## Idea Proposal
+> [Idea Proposal about this game](https://github.com/2356/jump-chicken/wiki/Idea-Proposal)
+
 ## Product Backlog
 > [Product Backlog about this game](https://github.com/2356/jump-chicken/wiki/Product-blacklog)
 
