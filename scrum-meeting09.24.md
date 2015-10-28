@@ -28,3 +28,18 @@
 * **obstacles：**
 
  eclipse自带安卓模拟器很卡
+
+### 米盛强：
+
+* **已完成：**
+
+ 成功安装android studio,并且能够运行虚拟机
+ 
+
+* **目标：**
+
+学习android编程，设计app基本框架
+
+* **obstacles：**
+
+ android 虚拟机安装了很久
