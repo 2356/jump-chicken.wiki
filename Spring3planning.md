@@ -1,4 +1,4 @@
-# Sprint2Planning
+# Sprint3Planning
 
 ## Sprint goal & Decompose each story into tasks
 
