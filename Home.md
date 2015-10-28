@@ -28,7 +28,8 @@
 > * 设计方面全由我（科理）负责，包括UI的所有按钮、角色、背景的绘制，已经游戏元素的设想。
 
 ## Product Backlog
-[Product Backlog about this game](https://github.com/2356/jump-chicken/wiki/Product-blacklog)
+> [Product Backlog about this game](https://github.com/2356/jump-chicken/wiki/Product-blacklog)
+
 ## Content
 > ---------------
 
@@ -56,14 +57,11 @@
 > ---------------
 
 ## Reflection on the software engineering process
-> ---------------
-
-[Reflection on the software engineering process](https://github.com/Xinyu01/Xin01/wiki/Reflection-on-the-software-engineering-process)
+> [Reflection on the software engineering process](https://github.com/Xinyu01/Xin01/wiki/Reflection-on-the-software-engineering-process)
 
 ## Communications
-
-* Face-to-face meetings
-* QQ
+> * Face-to-face meetings
+> * QQ
 
 ## Tools
 > *  Eclipse
