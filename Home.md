@@ -38,7 +38,17 @@
 
 
 ## Content
-> ---------------
+> 开始界面有三个按钮分别为
+
+> 1. play ——进入游戏选择界面，有2个按钮，分别为
+
+> * gamestart——开始屠鸡游戏
+
+> * extragame——钢琴小游戏
+
+> 1. CG——进入CG界面
+
+> 1. exit——点击一次询问是否退出，再点击退出程序
 
 ## Spring 
 > [Spring1](https://github.com/2356/jump-chicken/wiki/Sprint1Planning)
