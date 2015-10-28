@@ -34,9 +34,19 @@
 ## Spring 
 [Spring about this game](https://github.com/2356/jump-chicken/wiki/Spring-planning)
 ## Scrums
-[Scrums about this game]()
+ [Meeting 09/24](https://github.com/Xinyu01/Xin01/wiki/站立会议记录0924)
+
+ [Meeting 10/08](https://github.com/Xinyu01/Xin01/wiki/站立会议纪录1008)
+
+ [Meeting 10/15](https://github.com/Xinyu01/Xin01/wiki/站立会议记录1015)
+
+ [Meeting 10/22](https://github.com/Xinyu01/Xin01/wiki/站立会议记录1022)
+
 ## Tools
 > *  Eclipse
+> *  Github
+> *  Photoshop
+> *  PaintTool SAI
 > *  网上找的编程书籍。
 
 ## Demo
