@@ -21,13 +21,12 @@
 > 游戏没有终点（鸡再怎么跳也总有掉下来被吃掉的一天），按高度算分。
 > 这是一个有着很可爱帅气的画风的游戏
 
-## Product Backlog
-[Product Backlog about this game](https://github.com/2356/jump-chicken/wiki/Product-blacklog)
-
 ## Architecture &Design
 > * 架构源于涂鸦跳跃所带来的构想。
 > * 设计方面全由我（科理）负责，包括UI的所有按钮、角色、背景的绘制，已经游戏元素的设想。
 
+## Product Backlog
+[Product Backlog about this game](https://github.com/2356/jump-chicken/wiki/Product-blacklog)
 ## Content
 > ---------------
 
@@ -42,13 +41,13 @@
 
  [Meeting 10/22](https://github.com/Xinyu01/Xin01/wiki/站立会议记录1022)
 
+## Demo
+![](https://github.com/2356/jump-chicken/blob/master/%E8%87%AA%E5%88%B6%E7%B4%A0%E6%9D%90/jc2.0.jpg)
+![](https://github.com/2356/jump-chicken/blob/master/%E8%87%AA%E5%88%B6%E7%B4%A0%E6%9D%90/welcome.jpg)
+
 ## Tools
 > *  Eclipse
 > *  Github
 > *  Photoshop
 > *  PaintTool SAI
 > *  网上找的编程书籍。
-
-## Demo
-![](https://github.com/2356/jump-chicken/blob/master/%E8%87%AA%E5%88%B6%E7%B4%A0%E6%9D%90/jc2.0.jpg)
-![](https://github.com/2356/jump-chicken/blob/master/%E8%87%AA%E5%88%B6%E7%B4%A0%E6%9D%90/welcome.jpg)
