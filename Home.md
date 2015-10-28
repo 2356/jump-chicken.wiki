@@ -30,6 +30,10 @@
 ## Product Backlog
 > [Product Backlog about this game](https://github.com/2356/jump-chicken/wiki/Product-blacklog)
 
+## Requirement Validation
+> [Requirement Validation](https://github.com/Xinyu01/Xin01/wiki/Requirement-Validation)
+
+
 ## Content
 > ---------------
 
