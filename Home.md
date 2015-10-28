@@ -34,7 +34,9 @@
 
 ## Spring 
 [Spring1](https://github.com/2356/jump-chicken/wiki/Sprint1Planning)
+
 [Spring2](https://github.com/2356/jump-chicken/wiki/Sprint2Planning)
+
 [Spring3](https://github.com/2356/jump-chicken/wiki/Spring3planning)
 
 ## Scrums
