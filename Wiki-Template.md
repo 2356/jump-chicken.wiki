@@ -32,52 +32,9 @@
 > ---------------
 
 ## Spring 
-[Spring about this game](https://github.com/2356/jump-chicken/wiki/Product-blacklog)
+[Spring about this game](https://github.com/2356/jump-chicken/wiki/Spring-planning)
 ## Scrums
-
-> •Spring 1
- 所有人进行安卓开发环境的搭建，以及所需软件的安装。
- 科理：
- 	进行对游戏的宏观构想，进行游戏人物绘制
- 罗诚：
-       进行对scrum的了解。
- 米胜强：
- 	进行编程学习
-
-> •Spring 2
-科理：
-       设计游戏软件的UI，进行UI编程
-       实现游戏基本框架的建构。 
-       其中包括文字
-罗诚：
-       进行对scrum的了解。
-       上网查找相关代码资料
-米胜强：
-       进行编程学习
-
-> •Spring 3
-> 科理：
-> 	进行对github的安装 以及了解
-> 	建立github组
-> 	上传之前的编码代码
-> 	进行下一步游戏主程序编码的学习
-> 罗诚：
->       加入github组
-> 米胜强：
-> 	加入github组 
-
-> •Spring 4
-> 科理：
-> 	进行对github的代码上传 
-> 	重建游戏UI
-> 	增加新元素【cg】【extra game】
-> 	进行游戏主程序与UI 的对接（失败了）
-> 罗诚：
->       寻找并解剖相似游戏代码，学习他人程序中的各种类与方法的作用
-> 米胜强：
-> 	进行对github的代码上传
-
-
+[Scrums about this game]()
 ## Tools
 > *  Eclipse
 > *  网上找的编程书籍。
