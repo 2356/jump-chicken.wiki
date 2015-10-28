@@ -8,7 +8,7 @@
 
 >   Role: Scrum Master/Developer
 
-> * 米胜强（Github ID: Tingodv）
+> * 米盛强（Github ID: Tingodv）
 
 >   Role: Product Owner/Developer
 
