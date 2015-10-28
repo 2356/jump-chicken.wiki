@@ -1,10 +1,9 @@
-Idea Proposal 
+*** 
+# Idea Proposal
+*** 
 
-
-The 2015 themes are:
-
+### The 2015 themes are:
 * Learning apps for small children (< 10 years old)
-* App for public service
 
 1.	What is the name of the app you want to develop? (Tentative name)
 
