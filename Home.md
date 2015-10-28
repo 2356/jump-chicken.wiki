@@ -48,17 +48,16 @@
 
 >  [Meeting 10/22](https://github.com/2356/jump-chicken/wiki/scrum-meeting10.22)
 
-## Demo
-![](https://github.com/2356/jump-chicken/blob/master/%E8%87%AA%E5%88%B6%E7%B4%A0%E6%9D%90/jc2.0.jpg)
-![](https://github.com/2356/jump-chicken/blob/master/%E8%87%AA%E5%88%B6%E7%B4%A0%E6%9D%90/welcome.jpg)
-
 
 ## Testing 
 > ---------------
+
 ## Process description
 > ---------------
+
 ## Reflection on the software engineering process
 > ---------------
+
 [Reflection on the software engineering process](https://github.com/Xinyu01/Xin01/wiki/Reflection-on-the-software-engineering-process)
 
 ## Communications
@@ -72,3 +71,7 @@
 > *  Photoshop
 > *  PaintTool SAI
 > *  网上找的编程书籍。
+
+## Demo
+![](https://github.com/2356/jump-chicken/blob/master/%E8%87%AA%E5%88%B6%E7%B4%A0%E6%9D%90/jc2.0.jpg)
+![](https://github.com/2356/jump-chicken/blob/master/%E8%87%AA%E5%88%B6%E7%B4%A0%E6%9D%90/welcome.jpg)
