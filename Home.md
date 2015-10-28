@@ -46,9 +46,9 @@
 
 > * extragame——钢琴小游戏
 
-> 1. CG——进入CG界面
+> 2. CG——进入CG界面
 
-> 1. exit——点击一次询问是否退出，再点击退出程序
+> 3. exit——点击一次询问是否退出，再点击退出程序
 
 ## Spring 
 > [Spring1](https://github.com/2356/jump-chicken/wiki/Sprint1Planning)
