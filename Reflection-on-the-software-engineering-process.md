@@ -4,25 +4,25 @@
 * 我们使用Scrum方法管理我们发展。我们把要求划分为一小部分和一周的计划，使得我们在下一周能够看到我们的完成情况和找出我们编码上出现的问题。这使我们能够朝着正确的方向进发。
 
 ## Requirements
-* Description of the process and tools
+> ### ·Description of the process and tools
 
-我们用到的工具有QQ、github、git for windows、Eclipse、Android SDKSDK、NDK、Photoshop、PanitTool SAI。
+> 我们用到的工具有QQ、github、git for windows、Eclipse、Android SDKSDK、NDK、Photoshop、PanitTool SAI。
 
-我们主要用到了Eclipse、Photoshop以及PanitTool SAI，在绘图修图以及编码上面。
+> 我们主要用到了Eclipse、Photoshop以及PanitTool SAI，在绘图修图以及编码上面。
 
-我们的APP为一款休闲类游戏，游戏形式与涂鸦跳跃类似。游戏背景故事为屠夫准备杀鸡，鸡打算逃跑，便有玩家操控不断地往上跳，掉下来便游戏结束，按高度算分。
+> 我们的APP为一款休闲类游戏，游戏形式与涂鸦跳跃类似。游戏背景故事为屠夫准备杀鸡，鸡打算逃跑，便有玩家操控不断地往上跳，掉下来便游戏结束，按高度算分。
 
-* What worked well?
+> ### ·What worked well?
 
-我们所设计的游戏有完整的故事背景和吸引人的游戏模式，应该能吸引玩家进行游戏。
+> 我们所设计的游戏有完整的故事背景和吸引人的游戏模式，应该能吸引玩家进行游戏。
 
-### * What did not work well?
+> ### ·What did not work well?
 
-在设计初期我们不是太清楚我们想设计一款什么样的app，我们担心我们的技术水平不能不能实现这一款app。
+> 在设计初期我们不是太清楚我们想设计一款什么样的app，我们担心我们的技术水平不能不能实现这一款app。
 
-* What could be improved?
+> ### ·What could be improved?
 
-我们在软件需求开发过程中，应当勇于进行设计，因为scrum开发模式就是要求在每一段开发过程中对自身的不足之处进行调整，以实现下一阶段的任务。
+> 我们在软件需求开发过程中，应当勇于进行设计，因为scrum开发模式就是要求在每一段开发过程中对自身的不足之处进行调整，以实现下一阶段的任务。
 
 
 ### Design
