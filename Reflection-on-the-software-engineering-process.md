@@ -27,7 +27,21 @@
 
 ### Design
 
-* 我们小组认为在UI图片的设计上我们都比较满意，小组的成员能熟练的掌握Photoshop的操作，使UI的制作变得方便
+> ### ·Description of the process and tools
+
+> 我们组将我们的APP开发分成3个SCRUM，第一个scrum实现APP基本界面功能，第二个scrum实现APP核心游戏功能的开发，第三个scrum完善APP。
+
+> ### ·What worked well?
+
+> 我们组进行设计的过程能够基本按照scrum所制定的任务来完成，并且最终能够完成app所设定的要求。
+
+> ### ·What did not work well?
+
+> 我们有些队员并不能够在规定的scrum时间限制内完成所制定的任务，大部分是由于技术层面上的不熟悉所导致的。
+
+> ### ·What could be improved?
+
+> 应该对每个队员有一个更清晰的了解，了解他们所擅长的方面，以此来制定相对应的任务。
 
 ### Implementation
 
