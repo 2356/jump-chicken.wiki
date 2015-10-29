@@ -1,7 +1,7 @@
 # Reflection on the software engineering process
 
 ###Quality
-* 我们使用Scrum方法管理我们发展。我们把要求划分为一小部分和一周的计划，使得我们在下一周能够看到我们的完成情况和找出我们编码上出现的问题。这使我们能够朝着正确的方向进发。
+> * 我们使用Scrum方法管理我们发展。我们把要求划分为一小部分和一周的计划，使得我们在下一周能够看到我们的完成情况和找出我们编码上出现的问题。这使我们能够朝着正确的方向进发。
 
 ## Requirements
 > ### ·Description of the process and tools
