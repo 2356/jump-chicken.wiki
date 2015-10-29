@@ -74,7 +74,7 @@
 > 我们在做这项目之前可以说是完全不懂java安卓开发，所以一路以来都是边学习书籍，参考他人代码这样勉勉强强编出这个程序的。
 
 ## Reflection on the software engineering process
-> [Reflection on the software engineering process](https://github.com/Xinyu01/Xin01/wiki/Reflection-on-the-software-engineering-process)
+> [Reflection on the software engineering process](https://github.com/2356jump-chicken/wiki/Reflection-on-the-software-engineering-process)
 
 ## Communications
 > * Face-to-face meetings
